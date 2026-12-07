@@ -2127,6 +2127,7 @@ export interface NarinfoPart {
   nar_hash: string;
   references?: string[];
   deriver?: string | null;
+  ca?: string | null;
 }
 
 export interface NixCacheInfo {
